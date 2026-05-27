@@ -23,6 +23,7 @@ I am a dedicated **Full Stack Developer** with expertise in building robust, sca
 -    Open to collaboration on impactful open-source and enterprise projects
 -    Reach me at: sonudas50527@gmail.com
 -    linkdin - https://www.linkedin.com/in/sonu-das-397183321/
+-    codolio - https://codolio.com/profile/sonu_das
 ---------------------------------------------   -------------------------------------------------------------------------------------------------------------------
 
 ##  ＴＥＣＨＮＩＣＡＬ ＳＫＩＬＬＳ
