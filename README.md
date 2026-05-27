@@ -11,17 +11,20 @@
 </p>
 ---
  
-## 👨‍💻 About Me
+##  About Me
  
 I am a dedicated **Full Stack Developer** with expertise in building robust, scalable, and performant web applications. I specialize in the **JavaScript ecosystem** — from crafting responsive frontends with **React** to designing efficient backend services with **Node.js**.
  
-- 🔭 Currently building production-grade full stack applications
-- 🌱 Continuously deepening expertise in **System Design** and **Cloud Architecture**
-- 🤝 Open to collaboration on impactful open-source and enterprise projects
-- 📫 Reach me at: **your@email.com**
+-    Currently building production-grade full stack applications
+-    Continuously deepening expertise in **System Design** and **Cloud Architecture**
+-    Open to collaboration on impactful open-source and enterprise projects
+-    Reach me at: sonudas50527@gmail.com
+-    linkdin - https://www.linkedin.com/in/sonu-das-397183321/
+-    
+- 
 ---
  
-## 🛠️ Technical Skills
+##  Technical Skills
  
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
