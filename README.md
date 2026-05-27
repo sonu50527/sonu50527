@@ -76,15 +76,3 @@ I am a dedicated **Full Stack Developer** with expertise in building robust, sca
 </p>
 ---
  
-## 🏆 GitHub Trophies
- 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sonu50527&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
----
- 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sonu50527&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-<p align="center"><i>"Code is not just instructions for machines — it is a craft, a discipline, and a form of communication."</i></p>
- 
